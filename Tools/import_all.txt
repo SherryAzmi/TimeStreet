@@ -1,0 +1,24 @@
+character files: ['Crowd_1', 'Crowd_2', 'Crowd_3', 'Crowd_4', 'Crowd_5', 'Crowd_6', 'Father', 'Mother', 'Passerby']
+
+animation files: ['Fall', 'GetUp', 'Idle', 'Idle2', 'Run', 'Talk', 'Walk']
+
+imported character Crowd_1
+
+imported character Crowd_2
+
+imported character Crowd_3
+
+imported character Crowd_4
+
+imported character Crowd_5
+
+imported character Crowd_6
+
+imported character Mother
+
+animations ready: ['Fall', 'GetUp', 'Idle', 'Idle2', 'Run', 'Talk', 'Walk']
+
+swapped in: ['Father <- Father', 'Mother <- Mother', 'Passerby <- Passerby', 'Waiting_E1 <- Crowd_1', 'Waiting_E2 <- Crowd_2', 'Waiting_E3 <- Crowd_3', 'Waiting_W1 <- Crowd_4', 'Waiting_W2 <- Crowd_5', 'Waiting_W3 <- Crowd_6']
+
+level saved
+

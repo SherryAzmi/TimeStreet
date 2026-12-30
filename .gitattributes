@@ -1,0 +1,6 @@
+* text=auto
+*.uasset binary -delta
+*.umap binary -delta
+*.uproject text
+*.png binary
+*.json text

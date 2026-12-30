@@ -1,0 +1,28 @@
+# rebuilt by Unreal
+Binaries/
+Build/
+DerivedDataCache/
+Intermediate/
+Saved/
+.vs/
+*.sln
+*.suo
+*.VC.db
+*.opensdf
+build.log
+
+# working files, not needed to open or build the game
+Backup/
+ImportFiles/
+.claude/
+.mcp.json
+Tools/shots/
+Tools/skin/
+Tools/voice_samples/
+Tools/face/*.png
+Tools/__pycache__/
+Tools/*.out.txt
+Tools/*_out.txt
+Tools/_*
+Content/Developers/
+Content/Collections/

@@ -1,0 +1,6 @@
+src=open('C:/ohq/unreal/Shahrat/Tools/patch_move.py').read().split("patch('TSStoryCharacter.h'")[0]; exec(src)
+patch('TSAudio.h',[('TEXT("SW_Impact"), 1.1f)','TEXT("SW_Impact"), 0.75f)')])
+patch('TSStoryCar.cpp',[('TSAudio::At(this, BrakeSound, GetActorLocation(), 1.2f)','TSAudio::At(this, BrakeSound, GetActorLocation(), 0.8f)')])
+patch('TSDreamDirector.cpp',[('TEXT("SW_CarHorn"), Car->GetActorLocation(), 1.2f','TEXT("SW_CarHorn"), Car->GetActorLocation(), 0.85f'),('MusicComp->FadeOut(0.1f, 0.f); MusicComp = nullptr;','MusicComp->FadeOut(0.7f, 0.f); MusicComp = nullptr;')])
+patch('TSScenarioDirector.cpp',[('	StopLoops(0.1f);\n	if (SaveMusic) { SaveMusic->FadeOut(0.1f, 0.f);','	StopLoops(0.7f);\n	if (SaveMusic) { SaveMusic->FadeOut(0.7f, 0.f);'),('SaveMusic->FadeOut(1.6f, 0.f)','SaveMusic->FadeOut(2.8f, 0.f)')])
+patch('TSGameMode.cpp',[('It->FadeSadMusic(0.9f);\n','It->FadeSadMusic(0.9f);\n			TSAudio::Mix(this, TEXT("SM_Out"));   // the street goes quiet with the picture, not with a cut\n')])
